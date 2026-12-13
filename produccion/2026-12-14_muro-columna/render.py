@@ -429,7 +429,7 @@ def frame(t):
         if t < 4.0:
             text_block(img, [[("¿Qué va primero:", False)]], W / 2, 270, 0.1, t, size=92, t_out=3.75)
             text_block(img, [[("la", False), ("COLUMNA", True)], [("o el", False), ("MURO?", True)]], W / 2, 390, 0.7, t, size=100, t_out=3.75)
-            pill(img, W / 2, 700, "Casi todos responden mal", 1.9, t, size=36, t_out=3.75)
+            pill(img, W / 2, 700, "¿Tú qué dirías?", 1.9, t, size=36, t_out=3.75)
             # signo de pregunta animado sobre el muro
             k = back(prog(t, 1.2, 1.6))
             if k > 0:
