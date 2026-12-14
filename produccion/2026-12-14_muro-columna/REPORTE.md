@@ -95,4 +95,7 @@ Según los datos de Metricool para Facebook, el pico del lunes está entre las *
 
 ## 8. Enlace de la publicación
 
-Se completará cuando Metricool confirme la publicación del 14/12 a las 7:30.
+Publicado el lunes 14/12/2026 a las 7:30 a. m. (Lima), según Metricool:
+
+- Facebook Reel: https://facebook.com/reel/999949099484628
+- TikTok: https://www.tiktok.com/@lincolpachecoarev/video/7719136475782204680
